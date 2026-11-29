@@ -1,0 +1,21 @@
+id: blackthorn
+name: Blackthorn
+community: en
+runs:
+- start: "2026-11"
+  end: now
+  start_sure: exact
+  end_sure: bound
+milestones:
+- date: "2026-11-28"
+  what: launch
+  source: 1
+note: >-
+  launched 28 Nov 2026 on OpenDAoC; not on the DOL portal. The herald counts characters, not players online:
+  5,509 on launch day, 9,948 a day later. A launch-day Reddit post (r/daoc, link not kept) claimed 4,000+ online,
+  and a reply estimated 1,200 to 1,500 active players
+sources:
+- url: https://blackthorn-daoc.com/
+  what: 'Blackthorn home page, read 29 Nov 2026: "28 NOV 2026"'
+- url: https://herald.blackthorn-daoc.com/stats/realms/population
+  what: 'Blackthorn herald, realm population: characters per realm, read 28 and 29 Nov 2026'

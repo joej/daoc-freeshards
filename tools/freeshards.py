@@ -232,7 +232,7 @@ def export(shards, links, out=EXPORTS):
 
 FIGURE_COLUMNS = ["posted_utc", "observed_from", "observed_to", "observed_basis", "shard", "kind", "value",
                   "qualifier", "what", "who", "source_url", "source_label"]
-FIGURE_KINDS = {"online", "peak", "typical_peak", "record", "zone", "cap", "capacity"}
+FIGURE_KINDS = {"online", "peak", "typical_peak", "record", "zone", "cap", "capacity", "characters"}
 FIGURE_QUALIFIERS = {"stated", "approx", "at_least"}
 FIGURE_WHO = {"staff", "player"}
 UTC = re.compile(r"^(19|20)\d\d-[01]\d-[0-3]\dT[0-2]\d:[0-5]\dZ$")

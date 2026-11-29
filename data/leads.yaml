@@ -42,8 +42,6 @@ leads:
   reason: Unverified search summary only; site not reachable.
 - name: Hungarian Kingdom, dark.reality.lv, Different Reality, FUNSERVERS.NL.NU, Cometa
   reason: Single sighting each (2005 listing or 2014 'last seen').
-- name: Blackthorn
-  reason: 'Not yet running: launch announced for 28 Nov 2026.'
 - name: OpenDAoC
   reason: A codebase, not a shard (Atlas's code, 2022); no Atlas -> OpenDAoC link for that reason.
 # From the live DOL portal, read 17-18 Nov 2026 (data/dol-portal/server-pages-2026-11-18.csv). "Record" is the

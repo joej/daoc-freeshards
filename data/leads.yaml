@@ -69,3 +69,8 @@ leads:
 - name: Red Moon (s=1200), Titan (s=1203, registered as 'Titian')
   reason: 'Small recent servers: Red Moon registered about 2021, record 5, still reporting Nov 2026; Titan
     registered about 2023, record 40, last report about 2023.'
+- name: Elysium (elysiumshard.org)
+  reason: 'Announced as an upcoming 1.65 classic freeshard ("based around the 1.65 patch level, with a revolutionary
+    custom world"); archived pages from Sep 2023 to Sep 2025, which in Apr 2025 still read "under development" and
+    "ELYSIUM OFFLINE" (https://web.archive.org/web/20250408000251/https://www.elysiumshard.org/). No launch, no player
+    figures and no DOL portal entry found; the domain no longer resolves (Nov 2026).'

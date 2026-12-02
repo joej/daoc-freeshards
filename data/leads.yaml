@@ -69,3 +69,7 @@ leads:
 - name: Red Moon (s=1200), Titan (s=1203, registered as 'Titian')
   reason: 'Small recent servers: Red Moon registered about 2021, record 5, still reporting Nov 2026; Titan
     registered about 2023, record 40, last report about 2023.'
+- name: Sleepy Hallows (sleepyhallows.com)
+  reason: 'Freeshard with its own Unreal Engine 5 client ("Dark Age of Camelot reforged in Unreal Engine 5"); Alpha 1
+    opened 19 Nov 2026 for members of its Discord, sign-in with Discord, launcher 0.2.9 downloading a ~6 GB game
+    (https://sleepyhallows.com/enter/). Lead until it has dated public milestones beyond the alpha and player figures.'
